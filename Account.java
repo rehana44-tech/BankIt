@@ -7,6 +7,9 @@ public class Account{
         this.holderName=holderName;
         this.balance=0.0;
         }
+        public int getAccountNumber(){
+            return accountNumber;
+        }
         public boolean deposit(double amount){
             if(amount<=0){
                 return false;

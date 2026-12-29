@@ -13,4 +13,17 @@ public class Bank {
         System.out.println("Account successfully created");
         System.out.println("Account Number: "+accountNumber);
     }
+    public Account FindAccount(int accountNumber){
+        for(Account account:accounts){
+            if(account.getAccountNumber()==accountNumber){
+                return account;
+            }
+        }
+        return null;
+    }
+    public void listAccounts(){
+        for(Account account:accounts){
+            System.out.println("Account Number:"+account.getAccountNumber());
+        }
+    }
 }
