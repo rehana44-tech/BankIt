@@ -61,3 +61,10 @@ BankIt uses Java's `ArrayList` to store account information in memory while the 
 The account data is temporary and is not saved permanently. When the application closes, the stored account information is lost.
 
 Persistent storage using files or a database is currently outside the scope of this project.
+## Internship
+
+This project was built during the remote [Spring Boot internship](https://www.skill-me-intern.in/internships/java-spring-boot?utm_source=github&utm_medium=readme&utm_campaign=project_readme) at [SkillMe](https://www.skill-me-intern.in/?utm_source=github&utm_medium=readme). Each weekly milestone was reviewed and approved by the SkillMe team.
+
+[![SkillMe Spring Boot internship](https://img.shields.io/static/v1?label=SkillMe&message=Spring%20Boot%20internship&color=4f46e5)](https://www.skill-me-intern.in/portfolio.html?student_id=4806)
+
+Verified Proof of Work: https://www.skill-me-intern.in/portfolio.html?student_id=4806
