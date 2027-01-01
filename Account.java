@@ -11,8 +11,26 @@ public class Account{
         this.balance=0.0;
         this.transactions=new ArrayList<>();
         }
+        public Account (int accountNumber,String holderName,double balance){
+        this.accountNumber=accountNumber;
+        this.holderName=holderName;
+        this.balance=balance;
+        this.transactions=new ArrayList<>();
+        }
+        public void addTransaction(Transaction transaction){
+            transactions.add(transaction);
+        }
         public int getAccountNumber(){
             return accountNumber;
+        }
+        public String getHolderName(){
+            return holderName;
+        }
+        public double getBalance(){
+            return balance;
+        }
+        public List<Transaction> getTransactions(){
+            return transactions;
         }
         public boolean deposit(double amount){
             if(amount<=0){
