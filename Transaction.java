@@ -8,6 +8,11 @@ public class Transaction{
         this.amount=amount;
         this.timestamp=LocalDateTime.now();
     }
+    public Transaction(TransactionType type , double amount,LocalDateTime timestamp){
+        this.type=type;
+        this.amount=amount;
+        this.timestamp=timestamp;
+    }
     public TransactionType getType(){
         return type;
     }
